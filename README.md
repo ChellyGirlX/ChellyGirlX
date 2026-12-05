@@ -1,7 +1,5 @@
 ## Hi there 👋
 
-<!--
-**ChellyGirlX/ChellyGirlX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 - 🔭 I’m currently working on oncology outcomes modeling and AI for stained tissue images
 - 🌱 I’m currently learning computational pathology and deep learning for cancer data
